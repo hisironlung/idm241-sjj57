@@ -60,6 +60,23 @@ header h1{
     max-width: 100%; width: 15vw; object-fit: contain;
 }
 
+header div ul{
+    color: var(--white);
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    column-gap: 2vw;
+}
+
+header a{
+    color: var(--white);
+    text-decoration: none;
+}
+
+header a:visited{
+    color: var(--white);
+}
+
 #objects{
     display: flex; flex-direction: row; align-items: center; justify-content: center; column-gap: 5vw; margin-bottom: 6vw;
 }
