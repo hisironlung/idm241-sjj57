@@ -105,6 +105,14 @@ header a:visited{
     justify-content: center;
 }
 
+.content a{
+    color: var(--light);
+}
+
+.content a:visited{
+    color: var(--light);
+}
+
 .content .section{
     display: flex;
     flex-direction: column;
